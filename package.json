@@ -52,7 +52,7 @@
 		"browserslist": "^4.28.8",
 		"concurrently": "^9.2.4",
 		"cross-env": "^7.0.3",
-		"cross-spawn": "^7.0.6",
+		"cross-spawn": "^8.0.0",
 		"env-ci": "^11.2.0",
 		"eslint": "^8.57.1",
 		"eslint-config-tradeshift": "^9.1.0",
