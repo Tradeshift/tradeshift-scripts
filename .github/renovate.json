@@ -5,6 +5,10 @@
 		{
 			"matchPackageNames": ["read-pkg-up"],
 			"allowedVersions": "<8"
+		},
+		{
+			"matchPackageNames": ["arrify"],
+			"allowedVersions": "<3"
 		}
 	]
 }
